@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Monolith TV: launcher minimalista para Android TV">
+  <defs>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#3A4470" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3A4470" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="360" rx="24" fill="#050507"/>
+  <rect width="1280" height="360" rx="24" fill="url(#glow)"/>
+  <rect x="112" y="102" width="66" height="156" rx="9" fill="#F4F4F5"/>
+  <g font-family="Inter, Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="232" y="188" font-size="88" font-weight="700" fill="#F4F4F5">Monolith TV</text>
+    <text x="236" y="244" font-size="30" fill="#9B9BA3">Launcher minimalista para Android TV</text>
+  </g>
+  <g fill="#1A1A1F">
+    <rect x="838" y="112" width="104" height="60" rx="10"/><rect x="958" y="112" width="104" height="60" rx="10"/><rect x="1078" y="112" width="104" height="60" rx="10"/>
+    <rect x="838" y="188" width="104" height="60" rx="10"/><rect x="1078" y="188" width="104" height="60" rx="10"/>
+  </g>
+  <rect x="954" y="185" width="112" height="66" rx="12" fill="#2A2A31" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="3"/>
+</svg>

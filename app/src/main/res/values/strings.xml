@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monolith TV</string>
+    <string name="settings">Configurações</string>
+    <string name="system_settings">Configurações da TV</string>
+    <string name="grid_mode">Tamanho da grade</string>
+    <string name="grid_large">Grande</string>
+    <string name="grid_compact">Compacto</string>
+    <string name="labels">Nomes dos apps</string>
+    <string name="shown">Visíveis</string>
+    <string name="hidden">Ocultos</string>
+    <string name="theme">Fundo</string>
+    <string name="theme_oled">Preto OLED</string>
+    <string name="theme_graphite">Cinza Grafite</string>
+    <string name="theme_blue">Azul Noturno</string>
+    <string name="apps_on_screen">Apps na tela (%1$d de %2$d)</string>
+    <string name="network_wifi">Conectado ao Wi-Fi</string>
+    <string name="network_wired">Conectado por cabo</string>
+    <string name="network_off">Sem conexão</string>
+    <string name="cannot_open">Não foi possível abrir.</string>
+    <string name="no_apps">Nenhum app na tela. Abra Configurações para escolher.</string>
+    <string name="service_name">Botão Início abre o Monolith TV</string>
+    <string name="service_description">Abre o Monolith TV quando você aperta o botão Início ou quando a tela inicial do Google TV aparece. Não lê o conteúdo da tela.</string>
+    <string name="card_style">Estilo dos cards</string>
+    <string name="style_icon">Ícone</string>
+    <string name="style_banner">Banner</string>
+    <string name="inputs">Entradas</string>
+    <string name="source_connected">Conectada</string>
+    <string name="source_standby">Em espera</string>
+    <string name="source_disconnected">Sem sinal</string>
+    <string name="back">Voltar</string>
+    <string name="move_hint">Mova com as setas. OK para concluir.</string>
+</resources>
